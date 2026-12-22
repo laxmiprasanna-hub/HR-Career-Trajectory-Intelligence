@@ -1,0 +1,101 @@
+Employee_ID,Age,Gender,Department,Education,Job_Role,Monthly_Salary_INR,Total_Experience_Years,Years_at_Company,Job_Satisfaction_1_to_5,Work_Life_Balance_1_to_5,Performance_Rating_1_to_5,Training_Hours_Annual,Overtime,Absenteeism_Days_Annual,Attrition
+EMP001,50,Female,HR,Bachelor's,HR Analyst,99260,17,6,3,3,4,52,No,4,No
+EMP002,55,Female,IT,Diploma,IT Manager,28063,22,13,1,3,4,52,No,13,Yes
+EMP003,24,Female,Sales,Bachelor's,Account Manager,62834,4,1,2,4,4,52,Yes,10,Yes
+EMP004,58,Female,HR,Bachelor's,HR Manager,39690,25,14,5,5,3,40,No,14,No
+EMP005,44,Female,Operations,Master's,Team Lead,24631,14,9,2,1,2,36,No,4,No
+EMP006,58,Male,Sales,Master's,Sales Executive,139610,9,3,2,3,4,41,Yes,12,Yes
+EMP007,34,Female,HR,Bachelor's,HR Manager,33497,10,5,5,4,3,27,Yes,7,No
+EMP008,57,Female,HR,Bachelor's,HR Manager,23185,10,9,5,2,4,42,Yes,2,Yes
+EMP009,43,Male,Operations,Master's,Operations Associate,141411,16,5,2,5,4,49,No,2,Yes
+EMP010,23,Male,IT,Master's,IT Manager,46105,2,2,3,3,3,47,No,8,No
+EMP011,36,Female,Finance,Diploma,Finance Associate,126520,12,10,4,4,4,39,No,5,No
+EMP012,26,Female,Sales,Bachelor's,Sales Manager,26004,13,11,5,3,5,8,No,1,No
+EMP013,56,Female,IT,Master's,IT Manager,41655,5,2,2,4,5,45,No,6,No
+EMP014,32,Male,Sales,Bachelor's,Account Manager,36160,6,5,3,4,3,25,No,10,Yes
+EMP015,29,Male,IT,Diploma,IT Manager,112402,4,4,4,3,4,46,No,5,No
+EMP016,42,Female,Operations,Bachelor's,Operations Associate,101379,18,10,4,3,4,35,Yes,15,Yes
+EMP017,37,Female,IT,Master's,Developer,82864,22,11,3,3,3,54,No,12,No
+EMP018,24,Female,Operations,Bachelor's,Operations Associate,52930,12,11,3,2,4,23,No,8,Yes
+EMP019,52,Male,Sales,Bachelor's,Account Manager,33374,18,15,2,3,3,57,No,14,Yes
+EMP020,53,Female,IT,Master's,IT Manager,94859,18,12,3,3,4,52,No,6,No
+EMP021,49,Female,HR,Bachelor's,HR Associate,51531,16,5,3,3,3,23,Yes,2,No
+EMP022,44,Female,Finance,Diploma,Analyst,97545,10,2,3,4,2,32,No,0,No
+EMP023,36,Female,Sales,Bachelor's,Sales Manager,109996,19,10,3,2,2,34,Yes,15,No
+EMP024,41,Male,Sales,Master's,Sales Executive,130728,20,14,4,3,3,48,Yes,15,No
+EMP025,40,Female,HR,Bachelor's,HR Manager,85230,20,15,4,5,3,43,No,11,No
+EMP026,27,Female,Operations,Bachelor's,Operations Associate,22606,6,4,3,2,3,52,No,1,No
+EMP027,24,Male,IT,Bachelor's,IT Manager,57925,14,4,4,2,5,25,No,4,Yes
+EMP028,30,Male,Operations,Bachelor's,Team Lead,131232,10,1,3,3,4,33,No,0,No
+EMP029,38,Female,Operations,Bachelor's,Team Lead,90256,3,3,3,4,3,29,No,0,Yes
+EMP030,27,Female,HR,Master's,HR Associate,101247,17,9,2,3,4,55,No,3,No
+EMP031,25,Male,HR,Master's,HR Analyst,80601,10,9,4,4,3,22,Yes,9,No
+EMP032,53,Female,Sales,Master's,Sales Manager,42831,14,6,3,4,3,37,Yes,1,No
+EMP033,35,Male,Finance,Bachelor's,Finance Associate,136778,14,5,5,4,4,11,No,15,Yes
+EMP034,43,Male,Finance,Bachelor's,Finance Manager,120936,14,13,5,4,4,52,No,7,No
+EMP035,40,Male,IT,Bachelor's,Systems Analyst,149384,12,7,4,5,3,26,Yes,4,No
+EMP036,48,Female,Operations,Master's,Operations Manager,131503,14,13,2,3,4,24,No,8,No
+EMP037,49,Male,Operations,Master's,Team Lead,59265,21,15,2,1,2,37,No,12,Yes
+EMP038,32,Male,IT,Bachelor's,Systems Analyst,54545,16,5,4,5,3,32,Yes,5,No
+EMP039,53,Female,Operations,Master's,Operations Associate,53804,4,4,3,3,5,52,No,0,Yes
+EMP040,35,Male,IT,Bachelor's,Systems Analyst,139606,19,15,4,3,4,34,No,0,Yes
+EMP041,52,Male,IT,Bachelor's,Developer,93288,21,10,1,4,5,33,No,13,No
+EMP042,36,Male,Sales,Bachelor's,Account Manager,80171,8,5,4,1,3,10,Yes,1,No
+EMP043,25,Female,HR,Bachelor's,HR Associate,145938,11,10,4,2,4,6,No,10,Yes
+EMP044,49,Female,Finance,Master's,Analyst,99238,13,8,2,1,3,27,Yes,6,Yes
+EMP045,22,Male,Sales,Diploma,Account Manager,138408,20,14,3,2,3,60,No,12,No
+EMP046,50,Female,Sales,Bachelor's,Sales Executive,148036,11,4,3,4,3,56,Yes,0,No
+EMP047,22,Male,Finance,Bachelor's,Finance Manager,32169,18,15,3,4,4,40,No,14,No
+EMP048,28,Male,Finance,Master's,Analyst,68276,26,15,3,3,3,40,No,11,No
+EMP049,43,Male,HR,Diploma,HR Manager,115970,9,3,3,2,4,26,Yes,7,No
+EMP050,56,Female,Operations,Master's,Operations Associate,126085,6,3,3,1,4,14,No,3,No
+EMP051,36,Male,Operations,Bachelor's,Operations Associate,41006,19,8,3,3,4,5,Yes,15,No
+EMP052,25,Female,Operations,Master's,Team Lead,62755,12,1,5,3,3,23,Yes,4,No
+EMP053,29,Male,HR,Bachelor's,HR Associate,92166,10,5,1,4,4,22,Yes,7,Yes
+EMP054,55,Female,IT,Diploma,Developer,124300,7,7,3,4,3,15,No,6,No
+EMP055,48,Female,HR,Bachelor's,HR Analyst,36459,22,15,3,3,4,19,No,3,No
+EMP056,24,Male,HR,Master's,HR Associate,98894,21,15,3,4,2,6,No,6,No
+EMP057,35,Male,IT,Bachelor's,IT Manager,59944,4,3,3,3,3,39,Yes,2,Yes
+EMP058,31,Male,IT,Bachelor's,Developer,49693,21,14,1,4,2,56,No,0,Yes
+EMP059,27,Female,Operations,Master's,Operations Associate,87971,12,2,4,2,2,43,Yes,4,No
+EMP060,53,Male,Operations,Master's,Team Lead,74995,13,12,5,3,4,30,No,1,Yes
+EMP061,44,Male,IT,Bachelor's,IT Manager,103371,21,13,2,3,4,28,No,6,No
+EMP062,27,Male,IT,Diploma,Developer,62657,15,14,4,4,3,22,No,13,No
+EMP063,45,Male,IT,Master's,Developer,127380,12,4,3,3,2,12,No,2,No
+EMP064,36,Female,HR,Bachelor's,HR Manager,31997,19,14,3,4,1,38,No,0,No
+EMP065,23,Female,IT,Bachelor's,IT Manager,132321,2,2,2,3,3,36,No,1,Yes
+EMP066,38,Male,IT,Bachelor's,Systems Analyst,25818,19,8,3,3,5,5,No,8,Yes
+EMP067,28,Male,IT,Master's,Systems Analyst,116195,9,8,5,4,4,28,Yes,4,No
+EMP068,30,Female,Finance,Bachelor's,Analyst,66349,12,5,4,1,3,20,No,7,No
+EMP069,54,Female,Operations,Bachelor's,Team Lead,71067,3,1,5,2,4,14,Yes,0,Yes
+EMP070,47,Male,IT,Diploma,Systems Analyst,24436,23,12,4,2,2,44,Yes,5,No
+EMP071,26,Male,Operations,Diploma,Operations Associate,111869,14,6,4,1,3,34,Yes,6,No
+EMP072,53,Female,Finance,Master's,Finance Associate,43182,19,10,5,2,3,40,No,6,No
+EMP073,42,Male,Sales,Diploma,Sales Executive,106372,12,7,4,4,3,44,No,8,Yes
+EMP074,54,Male,Operations,Master's,Operations Manager,114824,11,6,4,3,4,59,Yes,12,Yes
+EMP075,49,Female,Operations,Master's,Team Lead,130191,21,14,3,3,4,49,No,7,No
+EMP076,33,Female,Finance,Master's,Analyst,112636,11,2,3,4,4,39,No,13,Yes
+EMP077,41,Male,Finance,Bachelor's,Analyst,60592,22,12,3,4,3,54,No,8,Yes
+EMP078,41,Female,IT,Bachelor's,IT Manager,116539,12,12,4,3,4,31,No,4,No
+EMP079,48,Female,IT,Bachelor's,Developer,127722,13,6,2,4,5,60,Yes,3,Yes
+EMP080,30,Female,HR,Master's,HR Associate,62595,5,4,4,3,3,47,No,5,No
+EMP081,33,Male,IT,Bachelor's,Developer,37894,4,1,3,2,3,41,Yes,9,Yes
+EMP082,30,Female,Finance,Bachelor's,Analyst,135923,24,15,4,3,4,55,Yes,3,Yes
+EMP083,32,Female,Sales,Bachelor's,Sales Manager,40936,18,15,4,2,3,33,No,14,No
+EMP084,27,Female,Operations,Bachelor's,Team Lead,98010,13,4,5,2,5,45,No,7,No
+EMP085,22,Male,Operations,Bachelor's,Team Lead,52244,6,1,4,3,3,20,No,13,Yes
+EMP086,56,Male,Operations,Master's,Operations Manager,38131,4,2,2,4,5,58,No,10,Yes
+EMP087,23,Female,HR,Master's,HR Associate,121381,6,2,3,5,4,39,No,5,Yes
+EMP088,54,Female,IT,Bachelor's,Systems Analyst,40396,19,13,2,2,4,48,Yes,3,Yes
+EMP089,21,Female,Operations,Bachelor's,Team Lead,107789,23,14,3,3,5,30,Yes,11,Yes
+EMP090,50,Male,IT,Bachelor's,Systems Analyst,110716,10,3,5,2,3,53,Yes,5,Yes
+EMP091,33,Male,Operations,Master's,Operations Manager,29709,23,12,4,4,3,9,Yes,3,Yes
+EMP092,40,Female,HR,Master's,HR Associate,44136,13,3,3,3,3,11,No,14,No
+EMP093,31,Female,IT,Bachelor's,IT Manager,123679,15,6,2,1,4,33,Yes,7,No
+EMP094,39,Male,Finance,Master's,Finance Associate,86933,16,9,3,4,2,46,No,0,No
+EMP095,38,Male,Finance,Bachelor's,Analyst,37533,14,11,2,2,4,50,No,7,Yes
+EMP096,41,Female,IT,Bachelor's,Systems Analyst,148948,18,14,3,3,3,29,No,7,Yes
+EMP097,35,Female,Finance,Diploma,Finance Manager,55918,2,1,4,2,4,41,No,13,Yes
+EMP098,41,Male,Operations,Bachelor's,Team Lead,22512,7,3,4,2,1,35,No,11,Yes
+EMP099,52,Male,Operations,Bachelor's,Operations Associate,140294,16,5,4,4,3,58,No,3,No
+EMP100,37,Male,Sales,Bachelor's,Sales Executive,24122,10,5,1,3,2,41,No,2,No
